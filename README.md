@@ -2,6 +2,8 @@
 
 I built this tracker in order to solve a crucial problem in the energy sector: wasted solar energy a fixed panel misses as the sun moves. The ESP32 compares readings from two LDRs and drives a single servo to turn the panel toward the brighter side.
 
+<img width="1280" height="960" alt="Solar Tracker" src="https://github.com/user-attachments/assets/913fd414-52af-47e1-bfe8-45bd61f43085" />
+
 ## How it works
 
 The servo starts at 90°. About every 300 ms, the ESP32 reads both sensors at 12-bit resolution and subtracts the right reading from the left.
@@ -11,6 +13,8 @@ The servo starts at 90°. About every 300 ms, the ESP32 reads both sensors at 12
 
 For example, a left reading of 2,500 and a right reading of 2,000 give a difference of 500 counts. The servo receives a command of **70°**.
 
+## Demonstration
+https://github.com/user-attachments/assets/c591af82-263e-40ae-aa58-928024b3f400
 ## Wiring
 
 | Connection | ESP32 pin |
@@ -22,6 +26,8 @@ For example, a left reading of 2,500 and a right reading of 2,000 give a differe
 For each sensor, connect the LDR between 3.3 V and the input pin, then connect a 10 kΩ resistor between that pin and ground. This arrangement gives a higher reading in brighter light.
 
 Power the servo from a supply rated for the servo and connect its ground to the ESP32 ground.
+
+<img width="3200" height="1860" alt="ESP32-Solar-Tracker-Wiring" src="https://github.com/user-attachments/assets/eacfea0b-db3f-4247-ac31-fafe7d587a8b" />
 
 ## Run the tracker
 
